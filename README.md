@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React Portfolio (Vite)
 
 A React 18 portfolio organized into reusable components and a central data file.
@@ -86,3 +87,7 @@ react-portfolio-vite/
 ```
 
 > The supplied example content is retained as a starting point. Replace placeholder links and verify all personal details before publishing.
+=======
+# portfolio
+My Personal Portfolio Website
+>>>>>>> dc05dffd537823b6fe11765c8e068590dedba6df
